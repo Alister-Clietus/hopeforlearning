@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Get Educational Support – HOPE</title>
+<meta name="description" content="Request free online learning support from HOPE.">
+<meta property="og:title" content="HOPE – Every child deserves a chance to learn"><meta property="og:description" content="Personalised online learning support for students who need an extra helping hand."><meta property="og:type" content="website"><meta property="og:image" content="og-image.png">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="logo" viewBox="0 0 40 40"><circle cx="20" cy="20" r="20" fill="#F5E6A8"/><path d="M8 28h24" stroke="#343747" stroke-width="2.5" stroke-linecap="round"/><path d="M12 28a8 8 0 0116 0z" fill="#F6C7A8"/><path d="M20 10v4M10.5 14l3 3M29.5 14l-3 3" stroke="#343747" stroke-width="2.5" stroke-linecap="round"/><path d="M11 31h18v2H11z" fill="#C9B6E4"/></symbol></svg>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><div class="wrap nav-in">
+<a class="brand" href="index.html#home"><svg width="36" height="36" aria-hidden="true"><use href="#logo"/></svg>HOPE</a>
+<button class="burger" aria-label="Toggle menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+<nav id="menu" aria-label="Main"><a href="index.html#home">Home</a><a href="index.html#about">About Us</a><a href="index.html#approach">Our Approach</a><a href="index.html#students">Students</a><a href="index.html#volunteer">Volunteer</a><a class="btn btn-s menu-cta" href="student.html">Get Educational Support</a></nav>
+</div></header>
+
+<main id="main">
+<section id="student-form" class="sec tint-l page-top"><div class="wrap narrow">
+<h2 class="center">Let's get learning started.</h2>
+<p class="center sub">Tell us a little about what the student wants to learn. Our team will reach out to you.</p>
+<form class="form" id="studentForm" novalidate data-type="student">
+<p class="note">Share only what helps us plan the right support. Anything personal is optional and handled with care.</p>
+<div class="row"><div class="f"><label for="s-name">Student's full name *</label><input id="s-name" name="studentName" required autocomplete="name"></div>
+<div class="f"><label for="s-par">Parent/guardian name (optional)</label><input id="s-par" name="guardianName"></div></div>
+<div class="row"><div class="f"><label for="s-age">Age *</label><input id="s-age" name="age" type="number" min="3" max="25" required></div>
+<div class="f"><label for="s-grade">Grade/Class *</label><input id="s-grade" name="grade" required></div>
+<div class="f"><label for="s-board">School board (optional)</label><input id="s-board" name="board" placeholder="e.g. CBSE, State"></div></div>
+<div class="f"><label for="s-sub">Subjects requiring support *</label><input id="s-sub" name="subjects" required placeholder="e.g. Maths, Science, English"></div>
+<div class="f"><label for="s-need">What would the student like to learn or improve? *</label><textarea id="s-need" name="needs" rows="3" required></textarea></div>
+<div class="f"><label for="s-health">Does the student need flexible timing or any learning adjustments? (optional)</label><textarea id="s-health" name="healthLimits" rows="2"></textarea></div>
+<div class="f"><label for="s-fam">Anything else that would help us support the student? (optional)</label><textarea id="s-fam" name="familyCircumstances" rows="2"></textarea></div>
+<div class="row"><div class="f"><label for="s-lang">Preferred language *</label><input id="s-lang" name="language" required></div>
+<div class="f"><label for="s-ph">Contact number *</label><input id="s-ph" name="phone" type="tel" required autocomplete="tel"></div></div>
+<div class="row"><div class="f"><label for="s-em">Email address (optional)</label><input id="s-em" name="email" type="email" autocomplete="email"></div>
+<div class="f"><label for="s-time">Preferred time for contact *</label><select id="s-time" name="contactTime" required><option value="">Choose a time</option><option>Morning</option><option>Afternoon</option><option>Evening</option></select></div></div>
+<div class="f chk"><input id="s-ok" name="consent" type="checkbox" required><label for="s-ok">I agree that HOPE may contact me about this request. *</label></div>
+<button class="btn btn-p" type="submit">Request Learning Support</button><div class="msg" role="status" aria-live="polite"></div>
+</form><p class="center"><a href="index.html">← Back to home</a></p></div></section>
+</main>
+
+<footer><div class="wrap foot">
+<div><a class="brand" href="index.html#home"><svg width="32" height="32" aria-hidden="true"><use href="#logo"/></svg>HOPE</a><p>An educational support initiative giving students accessible, personalized and consistent academic help.</p><p class="tag">Helping students learn. Helping dreams continue.</p></div>
+<div><h3>Quick links</h3><a href="index.html#about">About Us</a><a href="index.html#approach">Our Approach</a><a href="student.html">Student registration</a><a href="volunteer.html">Volunteer registration</a><a href="index.html#contact">Contact</a></div>
+<div><h3>Follow</h3><a href="https://instagram.com/yourhandle" data-cfg="insta-f">Instagram</a><a href="https://wa.me/910000000000" data-cfg="wa-f">WhatsApp</a></div></div>
+<p class="copy">© <span id="yr">2026</span> HOPE. All rights reserved.</p></footer>
+<a class="wa-float" href="https://wa.me/910000000000" target="_blank" rel="noopener" aria-label="Chat on WhatsApp" data-cfg="wa-fl">💬</a>
+<script src="script.js"></script>
+</body></html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Volunteer – HOPE</title>
+<meta name="description" content="Join HOPE as a volunteer teacher or mentor.">
+<meta property="og:title" content="HOPE – Every child deserves a chance to learn"><meta property="og:description" content="Personalised online learning support for students who need an extra helping hand."><meta property="og:type" content="website"><meta property="og:image" content="og-image.png">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="logo" viewBox="0 0 40 40"><circle cx="20" cy="20" r="20" fill="#F5E6A8"/><path d="M8 28h24" stroke="#343747" stroke-width="2.5" stroke-linecap="round"/><path d="M12 28a8 8 0 0116 0z" fill="#F6C7A8"/><path d="M20 10v4M10.5 14l3 3M29.5 14l-3 3" stroke="#343747" stroke-width="2.5" stroke-linecap="round"/><path d="M11 31h18v2H11z" fill="#C9B6E4"/></symbol></svg>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><div class="wrap nav-in">
+<a class="brand" href="index.html#home"><svg width="36" height="36" aria-hidden="true"><use href="#logo"/></svg>HOPE</a>
+<button class="burger" aria-label="Toggle menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+<nav id="menu" aria-label="Main"><a href="index.html#home">Home</a><a href="index.html#about">About Us</a><a href="index.html#approach">Our Approach</a><a href="index.html#students">Students</a><a href="index.html#volunteer">Volunteer</a><a class="btn btn-s menu-cta" href="student.html">Get Educational Support</a></nav>
+</div></header>
+
+<main id="main">
+<section id="volunteer-form" class="sec tint-r page-top"><div class="wrap narrow">
+<h2 class="center">Join HOPE as a volunteer.</h2>
+<form class="form" id="volunteerForm" novalidate data-type="volunteer">
+<div class="row"><div class="f"><label for="v-name">Full name *</label><input id="v-name" name="fullName" required autocomplete="name"></div>
+<div class="f"><label for="v-age">Age (optional)</label><input id="v-age" name="age" type="number" min="16" max="99"></div></div>
+<div class="row"><div class="f"><label for="v-ph">Phone number *</label><input id="v-ph" name="phone" type="tel" required autocomplete="tel"></div>
+<div class="f"><label for="v-em">Email address *</label><input id="v-em" name="email" type="email" required autocomplete="email"></div></div>
+<div class="f"><label for="v-edu">Educational background *</label><input id="v-edu" name="education" required></div>
+<div class="row"><div class="f"><label for="v-sub">Subjects you can teach *</label><input id="v-sub" name="subjects" required></div>
+<div class="f"><label for="v-gr">Classes/grades you're comfortable teaching *</label><input id="v-gr" name="grades" required></div></div>
+<div class="f"><label for="v-exp">Teaching experience (optional)</label><textarea id="v-exp" name="experience" rows="2"></textarea></div>
+<div class="f"><label for="v-av">Availability *</label><textarea id="v-av" name="availability" rows="2" required placeholder="Days and times you could help"></textarea></div>
+<div class="f"><label for="v-why">Why do you want to volunteer? *</label><textarea id="v-why" name="motivation" rows="3" required></textarea></div>
+<div class="f chk"><input id="v-ok" name="consent" type="checkbox" required><label for="v-ok">I agree that HOPE may contact me. *</label></div>
+<button class="btn btn-p" type="submit">Join HOPE as a Volunteer</button><div class="msg" role="status" aria-live="polite"></div>
+</form><p class="center"><a href="index.html">← Back to home</a></p></div></section>
+</main>
+
+<footer><div class="wrap foot">
+<div><a class="brand" href="index.html#home"><svg width="32" height="32" aria-hidden="true"><use href="#logo"/></svg>HOPE</a><p>An educational support initiative giving students accessible, personalized and consistent academic help.</p><p class="tag">Helping students learn. Helping dreams continue.</p></div>
+<div><h3>Quick links</h3><a href="index.html#about">About Us</a><a href="index.html#approach">Our Approach</a><a href="student.html">Student registration</a><a href="volunteer.html">Volunteer registration</a><a href="index.html#contact">Contact</a></div>
+<div><h3>Follow</h3><a href="https://instagram.com/yourhandle" data-cfg="insta-f">Instagram</a><a href="https://wa.me/910000000000" data-cfg="wa-f">WhatsApp</a></div></div>
+<p class="copy">© <span id="yr">2026</span> HOPE. All rights reserved.</p></footer>
+<a class="wa-float" href="https://wa.me/910000000000" target="_blank" rel="noopener" aria-label="Chat on WhatsApp" data-cfg="wa-fl">💬</a>
+<script src="script.js"></script>
+</body></html>
