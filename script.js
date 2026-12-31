@@ -1,9 +1,9 @@
 'use strict';
 /* ===== CONFIG: replace placeholders here (also update hrefs in index.html if you prefer) ===== */
 const CONFIG = {
-  email: 'hello@example.org',
-  phone: '+91 00000 00000', phoneLink: '+910000000000',
-  whatsapp: '910000000000',            // country code + number, no "+"
+  email: 'alisterclietus.work@gmail.com',
+  phone: '+91 9074573015', phoneLink: '+919074573015',
+  whatsapp: '919074573015',            // country code + number, no "+"
   instagram: 'yourhandle'
 };
 (function applyConfig() {
